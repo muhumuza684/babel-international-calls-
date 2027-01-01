@@ -1,0 +1,18 @@
+services:
+  babel:
+    build: .
+    env_file: .env
+    volumes:
+      - babel-data:/data
+    restart: unless-stopped
+  caddy:
+    image: caddy:2
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy-data:/data
+    depends_on: [babel]
+    restart: unless-stopped
+volumes:
+  babel-data: {}
+  caddy-data: {}

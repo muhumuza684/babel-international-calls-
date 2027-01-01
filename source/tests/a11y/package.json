@@ -1,0 +1,1 @@
+{"name":"babel-a11y-tests","private":true,"dependencies":{"jsdom":"*","axe-core":"*"}}

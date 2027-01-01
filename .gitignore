@@ -1,0 +1,11 @@
+.env
+users.json*
+stats.json*
+topups.json*
+*.pem
+ui/
+backups/
+web/
+data*/
+__pycache__/
+node_modules/
